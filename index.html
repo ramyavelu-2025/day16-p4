@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Payroll System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; }
+    button { margin-top: 15px; padding: 10px 15px; cursor: pointer; }
+    .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h2>💼 Employee Payroll System</h2>
+
+  <form id="payrollForm">
+    <label>
+      Employee Active?
+      <select id="isActive">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+      </select>
+    </label>
+
+    <label>
+      Monthly Salary (₹):
+      <input type="number" id="salary" value="60000" min="0">
+    </label>
+
+    <label>
+      Years of Experience:
+      <input type="number" id="experience" value="8" min="0">
+    </label>
+
+    <label>
+      Department:
+      <select id="department">
+        <option value="1">IT</option>
+        <option value="2">HR</option>
+        <option value="3">Sales</option>
+      </select>
+    </label>
+
+    <label>
+      Is Manager?
+      <select id="isManager">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+      </select>
+    </label>
+
+    <label>
+      Employment Type:
+      <select id="isPermanent">
+        <option value="true">Permanent</option>
+        <option value="false">Contract</option>
+      </select>
+    </label>
+
+    <button type="button" onclick="calculatePayroll()">Calculate Payroll</button>
+  </form>
+
+  <div class="result" id="resultBox"></div>
+
+  <script src ="./employee.js"></script>
+
+  
+</body>
+</html>
